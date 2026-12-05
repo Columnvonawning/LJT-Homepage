@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year Ph.D. candidate in Computer Science at the [Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk), working in the [HKUST NLP Group](https://hkust-nlp.github.io), supervised by [Professor Junxian He](https://github.com/hkust-nlp). I graduated from [Shanghai Jiao Tong University (SJTU)](https://en.sjtu.edu.cn) in June 2024 with a B.Eng. degree. My research focuses on natural language processing and machine learning.
+I am a first-year Ph.D. candidate in Computer Science at the Hong Kong University of Science and Technology (HKUST), working in the HKUST NLP Group, supervised by Professor Junxian He. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024 with a B.Eng. degree. My research focuses on natural language processing and machine learning.
 
 Education
 ======
